@@ -1,0 +1,40 @@
+body {
+    background-color: rgb(43, 49, 110);
+}
+
+h1 {
+    margin: 10px;
+}
+
+p {
+    margin-top: 5px;
+    margin-left: 12px;
+}
+
+.escopo {
+    color: green;
+    border: 1px solid;
+    margin-block-end: auto;
+    background-color: aqua;
+}
+
+#titulo {
+    color: black;
+}
+
+.list-num {
+    border: 1px solid;
+    background-color: crimson;
+    margin-block-end: auto;
+}
+
+.list-none {
+    border: 1px solid;
+    background-color: rgb(20, 220, 37);
+    margin-block-end: auto;
+}
+
+.tabela {
+    border: 1px solid;
+    margin: auto;
+}

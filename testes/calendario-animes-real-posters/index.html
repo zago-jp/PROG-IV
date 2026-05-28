@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calendário Semanal de Animes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <p class="eyebrow">Lançamento semanal</p>
+      <h1>Calendário de Animes</h1>
+      <p>Organize seus lançamentos por dia, abra detalhes, veja o pôster oficial e acesse a página no MyAnimeList.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="toolbar">
+      <input id="searchInput" type="search" placeholder="Buscar anime, mangá ou novel..." />
+      <select id="dayFilter">
+        <option value="todos">Todos os dias</option>
+      </select>
+      <button id="clearBtn">Limpar</button>
+    </section>
+
+    <section id="status" class="status"></section>
+    <section id="calendar" class="calendar"></section>
+  </main>
+
+  <dialog id="animeModal" class="modal">
+    <div class="modal-grid">
+      <img id="modalPoster" alt="Pôster" />
+      <div class="modal-content">
+        <button id="closeModal" class="close" aria-label="Fechar">×</button>
+        <p id="modalDay" class="tag"></p>
+        <h2 id="modalTitle"></h2>
+        <p id="modalMeta" class="meta"></p>
+        <p id="modalDescription"></p>
+        <div class="actions">
+          <a id="modalMal" target="_blank" rel="noopener noreferrer">Abrir no MyAnimeList</a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <footer>
+    <p>Dados locais em <code>data/animes.json</code>. Para baixar pôsteres reais: <code>node tools/baixar-posters.js</code>.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

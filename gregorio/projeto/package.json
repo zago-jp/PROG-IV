@@ -1,0 +1,22 @@
+{
+  "name": "gerenciador-jogos-conquistas",
+  "version": "1.0.0",
+  "description": "Projeto web simples para gerenciar jogos em formato de conquistas.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "sqlite",
+    "jogos"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.22.1",
+    "sqlite3": "^6.0.1"
+  }
+}

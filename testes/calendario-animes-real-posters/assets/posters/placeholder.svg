@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="760" viewBox="0 0 520 760">
+  <rect width="520" height="760" fill="#171723"/>
+  <rect x="34" y="34" width="452" height="692" rx="22" fill="#20202f" stroke="#d9b65f" stroke-width="4"/>
+  <text x="260" y="355" fill="#f4f1ea" font-family="Arial" font-size="38" font-weight="700" text-anchor="middle">Poster</text>
+  <text x="260" y="410" fill="#b8b1a5" font-family="Arial" font-size="24" text-anchor="middle">execute o downloader</text>
+</svg>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeria de Jogos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="public">
+  <header class="topbar">
+    <div>
+      <span class="eyebrow">Conquistas</span>
+      <h1>Galeria de Jogos</h1>
+    </div>
+    <a class="admin-link" href="admin.html">Admin</a>
+  </header>
+
+  <main class="container">
+    <section class="filters" aria-label="Filtros da galeria">
+      <label for="genreFilter">Filtrar por gênero</label>
+      <select id="genreFilter">
+        <option value="">Todos</option>
+      </select>
+    </section>
+
+    <section id="publicGames" class="card-grid" aria-live="polite"></section>
+    <p id="publicEmpty" class="empty-message hidden">Nenhum jogo cadastrado ainda.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
