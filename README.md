@@ -28,3 +28,7 @@ Abra [localhost:3000/pessoa](http://localhost:3000/pessoa) para conferir a rota 
 | GET, PATCH, DELETE | `/pessoa/:id` |
 
 O serviço usa respostas de exemplo para demonstrar o mapeamento de rotas. O [script SQL da Aula 8](Aula_8/Pessoa_DataBase.sql) é uma atividade separada.
+
+## Testes da API Pessoa
+
+Na pasta `Aula_6_7/projeto-pessoa`, depois de `npm ci`, use `npm test -- --runInBand` para os testes unitários ou `npm run test:e2e -- --runInBand` para o [teste HTTP da rota raiz](Aula_6_7/projeto-pessoa/test/app.e2e-spec.ts). Os testes de [PessoaController](Aula_6_7/projeto-pessoa/src/pessoa/pessoa.controller.spec.ts) e [PessoaService](Aula_6_7/projeto-pessoa/src/pessoa/pessoa.service.spec.ts) verificam se o Nest consegue instanciar esses componentes.
