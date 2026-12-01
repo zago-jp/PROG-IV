@@ -12,7 +12,7 @@ Atividades da disciplina de Programação IV da UFMT, com exercícios de front-e
 
 ## Executar a API Pessoa
 
-Com Node.js 20 ou superior, execute a partir da raiz:
+Com Node.js 24, execute a partir da raiz:
 
 ```bash
 cd Aula_6_7/projeto-pessoa
