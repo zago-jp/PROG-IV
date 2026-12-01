@@ -1,0 +1,27 @@
+name: Testes da API Pessoa
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: Aula_6_7/projeto-pessoa/package-lock.json
+      - name: Testar a aplicação NestJS
+        working-directory: Aula_6_7/projeto-pessoa
+        run: |
+          npm ci
+          npm test -- --runInBand
+          npm run test:e2e -- --runInBand
+          npm run build
+          npm run start:dev > "$RUNNER_TEMP/pessoa.log" 2>&1 &
+          for tentativa in {1..30}; do
+            if curl -fsS http://localhost:3000/pessoa > "$RUNNER_TEMP/pessoa"; then break; fi
+            sleep 2
+          done
+          grep -Fq 'This action returns all pessoa' "$RUNNER_TEMP/pessoa"
